@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #070707;
+  --color-charcoal: #121212;
+  --color-graphite: #1d1d1f;
+  --color-fog: #f2f0ec;
+  --color-champagne: #d8c08a;
+  --color-brass: #a88b4f;
+}
+
+html { color-scheme: dark; }
+body { background: var(--color-ink); color: var(--color-fog); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

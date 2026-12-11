@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mason-shop",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-04-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": { "enabled": true }
+  // Secrets (set with `wrangler secret put` or in the Cloudflare dashboard):
+  //   SUPABASE_SERVICE_ROLE_KEY, ACCESS_CODE_PEPPER, SESSION_SECRET,
+  //   PAYPAL_CLIENT_SECRET, PAYPAL_WEBHOOK_ID
+  // Plain variables are listed in .env.example.
+}
